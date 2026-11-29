@@ -68,7 +68,7 @@ La monographie situe les observations du web documentaire dans un cadre reliant 
 
 Édition intégrale française et anglaise, dossiers de preuves et archive de reproduction. [Citation du livre au format BibTeX](https://zenodo.org/records/24422492/export/bibtex) · [ORCID de l’auteur](https://orcid.org/0009-0000-2056-3271).
 
-Fichier de citation du livre dans le dépôt: `docs/publications/zenodo-24422492.bib`.
+Le dépôt fournit aussi le fichier de citation `docs/publications/zenodo-24422492.bib`.
 
 ## Lire un instantané documentaire
 

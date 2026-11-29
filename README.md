@@ -68,7 +68,7 @@ The monograph places the documentary-web observations in a broader framework con
 
 Complete English and French monographs, evidence dossiers and reproduction archive. [Book citation in BibTeX](https://zenodo.org/records/24422492/export/bibtex) · [Author ORCID](https://orcid.org/0009-0000-2056-3271).
 
-Book citation file in the repository: `docs/publications/zenodo-24422492.bib`.
+The repository also provides the citation file `docs/publications/zenodo-24422492.bib`.
 
 ## Read a documentary snapshot
 
