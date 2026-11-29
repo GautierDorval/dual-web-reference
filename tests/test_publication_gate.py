@@ -250,6 +250,24 @@ class PublicationGateTests(unittest.TestCase):
         self.assertTrue(report["passed"], report["findings"])
         self.assertEqual((report["commits"], report["files"]), (1, 6))
 
+    def test_only_the_monograph_citation_is_admitted_and_its_text_is_scanned(self):
+        citation_path = "docs/publications/zenodo-24422492.bib"
+        citation = (REPO_ROOT / citation_path).read_bytes()
+        for path, content, expected in (
+            (citation_path, citation, []),
+            ("docs/publications/other.bib", citation, ["file_type_not_admitted"]),
+            ("docs/zenodo-24422492.bib", citation, ["file_type_not_admitted"]),
+            ("docs/publications/Zenodo-24422492.bib", citation, ["file_type_not_admitted"]),
+            (citation_path, TERM.encode() + b"\xff", ["private_term", "text_not_utf8"]),
+        ):
+            with self.subTest(path=path, expected=expected):
+                report = self.report(mutation({path: content}))
+                self.assertEqual(report["passed"], not expected, report["findings"])
+                self.assertCountEqual(report["findings"], [
+                    {"category": category, "path": path} for category in expected
+                ])
+        self.assertEqual(gate.admitted(citation_path), "text")
+
     def test_each_listed_counterexample_is_caught_by_its_category(self):
         for (category, variant), build in MUTATIONS.items():
             case = build(base_files())
