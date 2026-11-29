@@ -58,6 +58,18 @@ Explicit exclusion: 17 requests under those four names have **failed origin veri
 Separate network-claimed stratum on the main documentary population: 412 AI-role GET 200, including 361 recorded as Meta-ExternalAgent. Its origin predicate remains under review; these requests are never added to the provider-origin selection.
 <!-- dwr:end headline -->
 
+## Related research publication
+
+**Book DOI** [![Book DOI: 10.5281/zenodo.24422492](https://zenodo.org/badge/DOI/10.5281/zenodo.24422492.svg)](https://doi.org/10.5281/zenodo.24422492)
+
+Gautier Dorval (2026). [*Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies*](https://doi.org/10.5281/zenodo.24422492). Version 1.0.0. Zenodo.
+
+The monograph places the documentary-web observations in a broader framework connecting publication, governed context and action admission. Cite the book using its DOI, and cite these data using their dated edition and catalogue digest.
+
+Complete English and French monographs, evidence dossiers and reproduction archive. [Book citation in BibTeX](https://zenodo.org/records/24422492/export/bibtex) · [Author ORCID](https://orcid.org/0009-0000-2056-3271).
+
+Book citation file in the repository: `docs/publications/zenodo-24422492.bib`.
+
 ## Read a documentary snapshot
 
 The Gautier Dorval case starts at `/en/ai-use-policy/` (French: `/ai-usage-policy/`). Its declared machine entry point is `/.well-known/ai-governance.json`. The case sheet dates its snapshot; these documentary links are not an observed session. Paths remain copyable to avoid generating traffic from this presentation.
