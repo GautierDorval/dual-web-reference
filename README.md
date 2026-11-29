@@ -60,9 +60,11 @@ Separate network-claimed stratum on the main documentary population: 412 AI-role
 
 ## Related research publication
 
-**Book DOI** [![Book DOI: 10.5281/zenodo.24422492](https://zenodo.org/badge/DOI/10.5281/zenodo.24422492.svg)](https://doi.org/10.5281/zenodo.24422492)
+<!-- dwr: online badge for GitHub --> <a href="https://doi.org/10.5281/zenodo.24422492"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24422492.svg" alt="Book DOI 10.5281/zenodo.24422492"></a>
 
-Gautier Dorval (2026). [*Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies*](https://doi.org/10.5281/zenodo.24422492). Version 1.0.0. Zenodo.
+**Book DOI** [10.5281/zenodo.24422492](https://doi.org/10.5281/zenodo.24422492)
+
+Gautier Dorval (2026). [Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492). Version 1.0.0. Zenodo.
 
 The monograph places the documentary-web observations in a broader framework connecting publication, governed context and action admission. Cite the book using its DOI, and cite these data using their dated edition and catalogue digest.
 

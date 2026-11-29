@@ -60,9 +60,11 @@ Strate réseau déclarée distincte sur la population documentaire principale :
 
 ## Publication de recherche associée
 
-**DOI du livre** [![DOI du livre : 10.5281/zenodo.24422492](https://zenodo.org/badge/DOI/10.5281/zenodo.24422492.svg)](https://doi.org/10.5281/zenodo.24422492)
+<!-- dwr: badge en ligne pour GitHub --> <a href="https://doi.org/10.5281/zenodo.24422492"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24422492.svg" alt="DOI du livre 10.5281/zenodo.24422492"></a>
 
-Gautier Dorval (2026). [*Gouvernance interprétative des systèmes d’IA : fidélité de reconstruction, architectures de contrôle et études empiriques préliminaires*](https://doi.org/10.5281/zenodo.24422492). Version 1.0.0. Zenodo.
+**DOI du livre** [10.5281/zenodo.24422492](https://doi.org/10.5281/zenodo.24422492)
+
+Gautier Dorval (2026). [Gouvernance interprétative des systèmes d’IA : fidélité de reconstruction, architectures de contrôle et études empiriques préliminaires](https://doi.org/10.5281/zenodo.24422492). Version 1.0.0. Zenodo.
 
 La monographie situe les observations du web documentaire dans un cadre reliant publication, contexte gouverné et admission d’actions. Le livre se cite par son DOI ; ces données se citent par leur édition datée et l’empreinte de leur catalogue.
 
