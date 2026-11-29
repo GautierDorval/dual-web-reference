@@ -58,6 +58,20 @@ Exclusion explicite : 17 requêtes sous ces quatre noms ont une **vérification
 Strate réseau déclarée distincte sur la population documentaire principale : 412 GET 200 de rôles IA, dont 361 enregistrés comme Meta-ExternalAgent. Son prédicat d’origine reste en revue ; ces requêtes ne sont jamais additionnées à la sélection d’origine fournisseur.
 <!-- dwr:end headline -->
 
+## Publication de recherche associée
+
+<!-- dwr: badge en ligne pour GitHub --> <a href="https://doi.org/10.5281/zenodo.24422492"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24422492.svg" alt="DOI du livre 10.5281/zenodo.24422492"></a>
+
+**DOI du livre** [10.5281/zenodo.24422492](https://doi.org/10.5281/zenodo.24422492)
+
+Gautier Dorval (2026). [Gouvernance interprétative des systèmes d’IA : fidélité de reconstruction, architectures de contrôle et études empiriques préliminaires](https://doi.org/10.5281/zenodo.24422492). Version 1.0.0. Zenodo.
+
+La monographie situe les observations du web documentaire dans un cadre reliant publication, contexte gouverné et admission d’actions. Le livre se cite par son DOI ; ces données se citent par leur édition datée et l’empreinte de leur catalogue.
+
+Édition intégrale française et anglaise, dossiers de preuves et archive de reproduction. [Citation du livre au format BibTeX](https://zenodo.org/records/24422492/export/bibtex) · [ORCID de l’auteur](https://orcid.org/0009-0000-2056-3271).
+
+Le dépôt fournit aussi le fichier de citation `docs/publications/zenodo-24422492.bib`.
+
 ## Lire un instantané documentaire
 
 La politique IA du cas Gautier Dorval part de `/en/ai-use-policy/` (français : `/ai-usage-policy/`). Son entrée machine déclarée est `/.well-known/ai-governance.json`. L’instantané du cas est daté dans sa fiche ; ces liens documentaires ne sont pas une session observée. Les chemins restent copiables pour éviter de créer du trafic depuis cette présentation.
