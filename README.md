@@ -4,6 +4,15 @@
 
 This repository studies governance files, their documentary relations and recorded HTTP accesses.
 
+## Archived publications, November 30, 2026
+
+Gautier Dorval, version 1.0.0, two distinct records:
+
+- [Dual Web: Documentary architecture for interpretive governance and observation of published resources](https://doi.org/10.5281/zenodo.24686684), report.
+- [Dual Web Reference: Versioned observation corpus, M1 and M2](https://doi.org/10.5281/zenodo.24686744), dataset.
+
+Both records link the exact public source tree in their related identifiers. [CITATION.cff](CITATION.cff) distinguishes the archived corpus citation from this repository's evolving edition reference. The records preserve M1 r2 and M2 r1, their different populations, windows and approval states. Publication does not establish independent scientific validation, model reconstruction or comparable M1/M2 growth. Documentation and derived data use CC BY 4.0; code uses MIT; incorporated sources retain their own terms. Consult each record's component rights inventory.
+
 <!-- dwr:begin current-edition -->
 ## Month 2: automated accesses, profile B
 

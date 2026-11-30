@@ -4,6 +4,15 @@
 
 Ce dépôt étudie les fichiers de gouvernance, leurs relations documentaires et leurs accès HTTP enregistrés.
 
+## Publications archivées du 30 novembre 2026
+
+Gautier Dorval, version 1.0.0, deux dépôts distincts :
+
+- [Dual Web: Documentary architecture for interpretive governance and observation of published resources](https://doi.org/10.5281/zenodo.24686684), rapport.
+- [Dual Web Reference: Versioned observation corpus, M1 and M2](https://doi.org/10.5281/zenodo.24686744), jeu de données.
+
+Les deux notices relient l’arbre source public exact dans leurs identifiants associés. [CITATION.cff](CITATION.cff) distingue la citation du corpus archivé de la référence évolutive du dépôt. Les notices préservent M1 r2 et M2 r1, leurs populations, fenêtres et états d’approbation distincts. La publication n’établit ni validation scientifique indépendante, ni reconstruction par les modèles, ni croissance comparable entre M1 et M2. Documentation et données dérivées : CC BY 4.0 ; code : MIT ; sources incorporées : conditions d’origine. Consulter l’inventaire des droits par composant de chaque notice.
+
 <!-- dwr:begin current-edition -->
 ## Mois 2 : accès automatisés, profil B
 
