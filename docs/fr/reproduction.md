@@ -120,6 +120,8 @@ Il ne peut pas relancer la collecte, la classification du producteur, l’extrac
 
 ## Citer une édition
 
+La citation préférée de l’archive est **Dual Web Reference : corpus d’observation versionné, M1 et M2**, version 1.0.0 (2026-11-30), DOI [10.5281/zenodo.24686744](https://doi.org/10.5281/zenodo.24686744). Elle conserve les éditions internes ci-dessous. Pour une analyse, indiquer l’identifiant d’édition interne et le SHA-256 de son catalogue en plus du DOI de l’archive ; identifier le logiciel séparément lorsque pertinent. Le [rapport Dual Web associé](https://doi.org/10.5281/zenodo.24686684) possède sa propre citation et ne remplace pas celle du corpus.
+
 Citer l’identifiant de l’édition avec le SHA-256 de son `catalog.json` :
 
 ```text

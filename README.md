@@ -4,14 +4,16 @@
 
 This repository studies governance files, their documentary relations and recorded HTTP accesses.
 
-## Archived publications, November 30, 2026
+## Cite the corpus and the associated study
 
-Gautier Dorval, version 1.0.0, two distinct records:
+Gautier Dorval (2026). [Dual Web Reference: Versioned observation corpus, M1 and M2](https://doi.org/10.5281/zenodo.24686744). Dataset, version 1.0.0, published November 30, 2026. Zenodo. [All versions](https://doi.org/10.5281/zenodo.24686743).
 
-- [Dual Web: Documentary architecture for interpretive governance and observation of published resources](https://doi.org/10.5281/zenodo.24686684), report.
-- [Dual Web Reference: Versioned observation corpus, M1 and M2](https://doi.org/10.5281/zenodo.24686744), dataset.
+This archive packages the existing internal editions; it does not rename them. For an analysis, also identify M1 `2026-09-15_2026-10-15-r2` or M2 `2026-10-15_2026-11-15-r1` and the SHA-256 of its catalogue. Specify the software used separately when necessary. M1 and M2 have different populations and coverage; their counts do not establish growth.
 
-Both records link the exact public source tree in their related identifiers. [CITATION.cff](CITATION.cff) distinguishes the archived corpus citation from this repository's evolving edition reference. The records preserve M1 r2 and M2 r1, their different populations, windows and approval states. Publication does not establish independent scientific validation, model reconstruction or comparable M1/M2 growth. Documentation and derived data use CC BY 4.0; code uses MIT; incorporated sources retain their own terms. Consult each record's component rights inventory.
+The associated report is a separate publication: Gautier Dorval (2026), [Dual Web: Documentary architecture for interpretive governance and observation of published resources](https://doi.org/10.5281/zenodo.24686684), version 1.0.0, published November 30, 2026, Zenodo. [All report versions](https://doi.org/10.5281/zenodo.24686683). The corpus supplements this report; the report does not replace the data citation.
+
+`CITATION.cff` provides the preferred citation for the data archive. BibTeX files: `docs/publications/zenodo-24686744.bib` (corpus) and `docs/publications/zenodo-24686684.bib` (report). [Corpus citation export](https://zenodo.org/records/24686744/export/bibtex) · [Report citation export](https://zenodo.org/records/24686684/export/bibtex).
+
 
 <!-- dwr:begin current-edition -->
 ## Month 2: automated accesses, profile B
@@ -75,7 +77,7 @@ Separate network-claimed stratum on the main documentary population: 412 AI-role
 
 Gautier Dorval (2026). [Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies](https://doi.org/10.5281/zenodo.24422492). Version 1.0.0. Zenodo.
 
-The monograph places the documentary-web observations in a broader framework connecting publication, governed context and action admission. Cite the book using its DOI, and cite these data using their dated edition and catalogue digest.
+The monograph places the documentary-web observations in a broader framework connecting publication, governed context and action admission. Cite the book using its DOI, and cite these data using the corpus DOI, their dated edition and catalogue digest.
 
 Complete English and French monographs, evidence dossiers and reproduction archive. [Book citation in BibTeX](https://zenodo.org/records/24422492/export/bibtex) · [Author ORCID](https://orcid.org/0009-0000-2056-3271).
 

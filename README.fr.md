@@ -4,14 +4,16 @@
 
 Ce dépôt étudie les fichiers de gouvernance, leurs relations documentaires et leurs accès HTTP enregistrés.
 
-## Publications archivées du 30 novembre 2026
+## Citer le corpus et l’étude associée
 
-Gautier Dorval, version 1.0.0, deux dépôts distincts :
+Gautier Dorval (2026). [Dual Web Reference : corpus d’observation versionné, M1 et M2](https://doi.org/10.5281/zenodo.24686744). Jeu de données, version 1.0.0, publié le 30 novembre 2026. Zenodo. [Toutes les versions](https://doi.org/10.5281/zenodo.24686743).
 
-- [Dual Web: Documentary architecture for interpretive governance and observation of published resources](https://doi.org/10.5281/zenodo.24686684), rapport.
-- [Dual Web Reference: Versioned observation corpus, M1 and M2](https://doi.org/10.5281/zenodo.24686744), jeu de données.
+Cette archive regroupe les éditions internes existantes sans les renommer. Pour une analyse, préciser aussi M1 `2026-09-15_2026-10-15-r2` ou M2 `2026-10-15_2026-11-15-r1` et le SHA-256 de son catalogue. Identifier séparément le logiciel utilisé lorsque nécessaire. Les populations et couvertures de M1 et M2 diffèrent ; leurs comptes n’établissent pas une croissance.
 
-Les deux notices relient l’arbre source public exact dans leurs identifiants associés. [CITATION.cff](CITATION.cff) distingue la citation du corpus archivé de la référence évolutive du dépôt. Les notices préservent M1 r2 et M2 r1, leurs populations, fenêtres et états d’approbation distincts. La publication n’établit ni validation scientifique indépendante, ni reconstruction par les modèles, ni croissance comparable entre M1 et M2. Documentation et données dérivées : CC BY 4.0 ; code : MIT ; sources incorporées : conditions d’origine. Consulter l’inventaire des droits par composant de chaque notice.
+Le rapport associé est une publication distincte : Gautier Dorval (2026), [Dual Web : architecture documentaire de la gouvernance interprétative et observation des ressources publiées](https://doi.org/10.5281/zenodo.24686684), version 1.0.0, publié le 30 novembre 2026, Zenodo. [Toutes les versions du rapport](https://doi.org/10.5281/zenodo.24686683). Le corpus complète ce rapport ; le rapport ne remplace pas la citation des données.
+
+`CITATION.cff` propose la citation préférée de l’archive de données. Fichiers BibTeX : `docs/publications/zenodo-24686744.bib` (corpus) et `docs/publications/zenodo-24686684.bib` (rapport). [Export de citation du corpus](https://zenodo.org/records/24686744/export/bibtex) · [Export de citation du rapport](https://zenodo.org/records/24686684/export/bibtex).
+
 
 <!-- dwr:begin current-edition -->
 ## Mois 2 : accès automatisés, profil B

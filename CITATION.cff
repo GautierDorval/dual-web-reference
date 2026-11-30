@@ -6,13 +6,14 @@ message: >-
   reference approval and scientific-review states are recorded in config/editions.json
   outside the citation anchor. Cite the exact code commit for software and the
   edition identifier plus content manifest for data. The preferred citation below
-  identifies the separately archived M1/M2 corpus. Its record links the exact
-  source tree; this citation does not change edition approval states.
+  identifies the Zenodo corpus package 1.0.0, which preserves the internal M1 and M2
+  edition identifiers. It is distinct from the companion report and software.
 title: "Dual Web Reference: governance files, relations and recorded accesses on three sites"
 type: dataset
 authors:
   - family-names: Dorval
     given-names: Gautier
+    orcid: https://orcid.org/0009-0000-2056-3271
 version: "2026-10-15_2026-11-15-r1"
 repository-code: "https://github.com/GautierDorval/dual-web-reference"
 url: "https://github.com/GautierDorval/dual-web-reference"
@@ -24,28 +25,14 @@ keywords:
 license:
   - CC-BY-4.0
   - MIT
-
 preferred-citation:
   type: data
   title: "Dual Web Reference: Versioned observation corpus, M1 and M2"
   authors:
     - family-names: Dorval
       given-names: Gautier
-      orcid: "https://orcid.org/0009-0000-2056-3271"
-  doi: "10.5281/zenodo.24686744"
+      orcid: https://orcid.org/0009-0000-2056-3271
   version: "1.0.0"
   date-released: 2026-11-30
-  url: "https://zenodo.org/records/24686744"
-  publisher:
-    name: Zenodo
-references:
-  - type: report
-    title: "Dual Web: Documentary architecture for interpretive governance and observation of published resources"
-    authors:
-      - family-names: Dorval
-        given-names: Gautier
-        orcid: "https://orcid.org/0009-0000-2056-3271"
-    doi: "10.5281/zenodo.24686684"
-    version: "1.0.0"
-    date-released: 2026-11-30
-    url: "https://zenodo.org/records/24686684"
+  doi: 10.5281/zenodo.24686744
+  url: https://doi.org/10.5281/zenodo.24686744

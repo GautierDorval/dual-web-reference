@@ -13,7 +13,7 @@ from dwr.common import REPO_ROOT
 # SHA-256 of https://creativecommons.org/licenses/by/4.0/legalcode.txt, retrieved on 2026-10-17.
 CC_BY_4_SHA256 = "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
 # SHA-256 of CITATION.cff as validated with cffconvert 2.0.0 (schema 1.2.0) on 2026-11-30.
-CITATION_SHA256 = "504fdaad73e5ee1cd25d6059abfa96bc1079762376335a5c2acd9fce3c4b7f48"
+CITATION_SHA256 = "374d182753753b860ada06a2cc608b49fd88ecdd18d8d58538db010adb79c9a3"
 
 
 def licence_rows() -> dict:

@@ -216,7 +216,11 @@ def load_secrets(private_root: Path) -> Secrets:
 
 def admitted(path: str) -> str | None:
     """'text', 'binary' or None for a file type that is not admitted."""
-    if path == "docs/publications/zenodo-24422492.bib":
+    if path in {
+        "docs/publications/zenodo-24422492.bib",
+        "docs/publications/zenodo-24686684.bib",
+        "docs/publications/zenodo-24686744.bib",
+    }:
         return "text"
     name = path.rsplit("/", 1)[-1]
     if name in TEXT_NAMES or any(name.endswith(s) for s in TEXT_SUFFIXES):

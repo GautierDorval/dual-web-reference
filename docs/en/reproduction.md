@@ -120,6 +120,8 @@ A reader cannot re-run the collection, the producer classification, the extracti
 
 ## How to cite an edition
 
+The preferred archive citation is **Dual Web Reference: Versioned observation corpus, M1 and M2**, version 1.0.0 (2026-11-30), DOI [10.5281/zenodo.24686744](https://doi.org/10.5281/zenodo.24686744). It preserves the internal editions below. For an analysis, include the internal edition identifier and catalogue SHA-256 as well as the archive DOI; identify the software separately when relevant. The associated [Dual Web report](https://doi.org/10.5281/zenodo.24686684) has its own citation and does not replace the corpus citation.
+
 Cite the edition identifier together with the SHA-256 of its `catalog.json`:
 
 ```text
