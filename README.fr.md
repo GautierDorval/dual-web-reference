@@ -8,9 +8,9 @@ Ce dépôt étudie les fichiers de gouvernance, leurs relations documentaires et
 
 Gautier Dorval (2026). [Dual Web Reference : corpus d’observation versionné, M1 et M2](https://doi.org/10.5281/zenodo.24686744). Jeu de données, version 1.0.0, publié le 30 novembre 2026. Zenodo. [Toutes les versions](https://doi.org/10.5281/zenodo.24686743).
 
-Cette archive regroupe les éditions internes existantes sans les renommer. Pour une analyse, préciser aussi M1 `2026-09-15_2026-10-15-r2` ou M2 `2026-10-15_2026-11-15-r1` et le SHA-256 de son catalogue. Identifier séparément le logiciel utilisé lorsque nécessaire. Les populations et couvertures de M1 et M2 diffèrent ; leurs comptes n’établissent pas une croissance.
+Cette archive regroupe les éditions internes existantes sans les renommer. Pour une analyse, préciser aussi M1 `2026-09-15_2026-10-15-r2` ou M2 `2026-10-15_2026-11-15-r1` et le SHA-256 de son catalogue. Identifier séparément le logiciel utilisé lorsque nécessaire. Les populations et couvertures de M1 et M2 diffèrent ; leurs comptes n’établissent pas une croissance.
 
-Le rapport associé est une publication distincte : Gautier Dorval (2026), [Dual Web : architecture documentaire de la gouvernance interprétative et observation des ressources publiées](https://doi.org/10.5281/zenodo.24686684), version 1.0.0, publié le 30 novembre 2026, Zenodo. [Toutes les versions du rapport](https://doi.org/10.5281/zenodo.24686683). Le corpus complète ce rapport ; le rapport ne remplace pas la citation des données.
+Le rapport associé est une publication distincte : Gautier Dorval (2026), [Dual Web : architecture documentaire de la gouvernance interprétative et observation des ressources publiées](https://doi.org/10.5281/zenodo.24686684), version 1.0.0, publié le 30 novembre 2026, Zenodo. [Toutes les versions du rapport](https://doi.org/10.5281/zenodo.24686683). Le corpus complète ce rapport ; le rapport ne remplace pas la citation des données.
 
 `CITATION.cff` propose la citation préférée de l’archive de données. Fichiers BibTeX : `docs/publications/zenodo-24686744.bib` (corpus) et `docs/publications/zenodo-24686684.bib` (rapport). [Export de citation du corpus](https://zenodo.org/records/24686744/export/bibtex) · [Export de citation du rapport](https://zenodo.org/records/24686684/export/bibtex).
 
