@@ -168,3 +168,9 @@ python -I scripts/dwr.py render
 python -I scripts/dwr.py build-site
 python -m http.server 8000 --directory site/dist --bind localhost
 ```
+
+## Archived doctrinal reference
+
+Gautier Dorval’s [SSA-E + A2 + Dual Web doctrinal edition 1.4.0](https://doi.org/10.5281/zenodo.24789241), published on 3 December 2026, provides an English report with a French abstract and preserved source files. [BibTeX export](https://zenodo.org/records/24789241/export/bibtex), also provided in `docs/publications/zenodo-24789241.bib`.
+
+It is a distinct doctrinal reference, not a new M1/M2 observation or a revision of the corpus or study. Their preferred citations, frozen editions, approval states and component-specific rights remain unchanged.
