@@ -220,6 +220,7 @@ def admitted(path: str) -> str | None:
         "docs/publications/zenodo-24422492.bib",
         "docs/publications/zenodo-24686684.bib",
         "docs/publications/zenodo-24686744.bib",
+        "docs/publications/zenodo-24789241.bib",
     }:
         return "text"
     name = path.rsplit("/", 1)[-1]

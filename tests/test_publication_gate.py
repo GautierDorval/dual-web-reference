@@ -251,7 +251,7 @@ class PublicationGateTests(unittest.TestCase):
         self.assertEqual((report["commits"], report["files"]), (1, 6))
 
     def test_only_named_publication_citations_are_admitted_and_scanned(self):
-        for record in ("24422492", "24686684", "24686744"):
+        for record in ("24422492", "24686684", "24686744", "24789241"):
             citation_path = f"docs/publications/zenodo-{record}.bib"
             citation = (REPO_ROOT / citation_path).read_bytes()
             for path, content, expected in (
