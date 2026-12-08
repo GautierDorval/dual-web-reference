@@ -91,7 +91,7 @@ The report reanalyses M1 r2 and M2 r1 separately. It distinguishes selected HTTP
 
 **SEO interprétatif : qualité des sources, Dual Web et gouvernance interprétative.** Le rapport relit séparément M1 r2 et M2 r1. Il distingue les requêtes HTTP sélectionnées, les ressources distinctes et les dates observées, puis délimite ce que chaque population permet de conclure.
 
-[BibTeX](docs/publications/zenodo-24950980.bib) · [All versions / Toutes les versions](https://doi.org/10.5281/zenodo.24950979).
+[BibTeX export](https://zenodo.org/records/24950980/export/bibtex) · `docs/publications/zenodo-24950980.bib` · [All versions / Toutes les versions](https://doi.org/10.5281/zenodo.24950979).
 
 ## Read a documentary snapshot
 
