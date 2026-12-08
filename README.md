@@ -83,6 +83,14 @@ Complete English and French monographs, evidence dossiers and reproduction archi
 
 The repository also provides the citation file `docs/publications/zenodo-24422492.bib`.
 
+### Interpretive SEO report
+
+**[Interpretive SEO: Source quality, Dual Web and interpretive governance](https://doi.org/10.5281/zenodo.24950980)** · Gautier Dorval · Report 1.0.0 · Zenodo · 2026-12-07.
+
+The report reanalyses M1 r2 and M2 r1 separately. It distinguishes selected HTTP requests, distinct resources and observed dates, and documents what each population supports.
+
+[BibTeX export](https://zenodo.org/records/24950980/export/bibtex) · `docs/publications/zenodo-24950980.bib` · [All versions / Toutes les versions](https://doi.org/10.5281/zenodo.24950979).
+
 ## Read a documentary snapshot
 
 The Gautier Dorval case starts at `/en/ai-use-policy/` (French: `/ai-usage-policy/`). Its declared machine entry point is `/.well-known/ai-governance.json`. The case sheet dates its snapshot; these documentary links are not an observed session. Paths remain copyable to avoid generating traffic from this presentation.

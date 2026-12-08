@@ -83,6 +83,14 @@ La monographie situe les observations du web documentaire dans un cadre reliant 
 
 Le dépôt fournit aussi le fichier de citation `docs/publications/zenodo-24422492.bib`.
 
+### Rapport sur le SEO interprétatif
+
+**[SEO interprétatif : qualité des sources, Dual Web et gouvernance interprétative](https://doi.org/10.5281/zenodo.24950980)** · Gautier Dorval · Rapport 1.0.0 · Zenodo · 7 décembre 2026.
+
+Le rapport relit séparément M1 r2 et M2 r1. Il distingue les requêtes HTTP sélectionnées, les ressources distinctes et les dates observées, puis délimite ce que chaque population permet de conclure.
+
+[Exporter la citation en BibTeX](https://zenodo.org/records/24950980/export/bibtex) · `docs/publications/zenodo-24950980.bib` · [Toutes les versions](https://doi.org/10.5281/zenodo.24950979).
+
 ## Lire un instantané documentaire
 
 La politique IA du cas Gautier Dorval part de `/en/ai-use-policy/` (français : `/ai-usage-policy/`). Son entrée machine déclarée est `/.well-known/ai-governance.json`. L’instantané du cas est daté dans sa fiche ; ces liens documentaires ne sont pas une session observée. Les chemins restent copiables pour éviter de créer du trafic depuis cette présentation.
